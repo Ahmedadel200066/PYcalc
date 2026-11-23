@@ -1,5 +1,8 @@
 # PyCalc Documentation
 
+## Support
+[Support this project on Ko-fi](https://ko-fi.com/ahmedadel23545).
+
 ## Introduction
 
 **PyCalc** is a versatile calculator application built with Python and Tkinter. It supports both basic and scientific calculations and is designed to be user-friendly and cross-platform. This documentation provides essential information to help users get started with PyCalc, including features, installation instructions, usage guidelines, and troubleshooting tips.
