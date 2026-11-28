@@ -1,7 +1,7 @@
 # PyCalc Documentation
 
 ## Support
-[Support this project on Ko-fi](https://ko-fi.com/ahmedadel23545).
+[Support this project on Buy Me a Coffee](https://buymeacoffee.com/medoadel20y).
 
 ## Introduction
 
